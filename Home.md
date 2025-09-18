@@ -6,6 +6,8 @@ The Rural Experiences Platform is a digital marketplace that connects travelers 
 The project includes a mobile application (iOS/Android), a central Laravel backend, and a web back-office for administration.
 The main goal is to facilitate the discovery, booking, and management of experiences, ensuring a secure, scalable operation that complies with legal and privacy requirements.
 
+<br>
+
 ![Rural Experiencies](https://images.pexels.com/photos/2165688/pexels-photo-2165688.jpeg?cs=srgb&dl=pexels-quang-nguyen-vinh-222549-2165688.jpg&fm=jpg)
 
 This project will consist of 7 sprints:

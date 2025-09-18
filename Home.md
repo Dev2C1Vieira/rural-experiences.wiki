@@ -10,6 +10,8 @@ The main goal is to facilitate the discovery, booking, and management of experie
 
 ![Rural Experiencies](https://images.pexels.com/photos/2165688/pexels-photo-2165688.jpeg?cs=srgb&dl=pexels-quang-nguyen-vinh-222549-2165688.jpg&fm=jpg)
 
+<br>
+
 This project will consist of 7 sprints:
 * Analysis - [Analysis](https://github.com/Dev2C1Vieira/rural-experiences/wiki/Analysis)
 

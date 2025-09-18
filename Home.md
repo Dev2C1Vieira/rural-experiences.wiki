@@ -9,11 +9,11 @@ The goal of the project is the development of a software solution, but will focu
 ![Rural Experiencies](https://images.pexels.com/photos/2165688/pexels-photo-2165688.jpeg?cs=srgb&dl=pexels-quang-nguyen-vinh-222549-2165688.jpg&fm=jpg)
 
 This project will consist of 7 sprints:
-* Analysis - [Project Vision](https://github.com/Dev2C1Vieira/repo_M02/wiki/SP01.ProjectVision)
+* Analysis - [Analysis](https://github.com/Dev2C1Vieira/rural-experiences/wiki/Analysis)
 
-* Requirements - [Business Definition](https://github.com/Dev2C1Vieira/repo_M02/wiki/SP02.BusinessDef)
+* Requirements - [Requirements ](https://github.com/Dev2C1Vieira/rural-experiences/wiki/Requirements)
 
-* ER Diagram - [Requirements](https://github.com/Dev2C1Vieira/repo_M02/wiki/SP03.Requirements)
+* ER Diagram - [ER Diagram](https://github.com/Dev2C1Vieira/rural-experiences/wiki/Requirements)
 
 # Notes:
 

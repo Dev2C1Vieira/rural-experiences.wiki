@@ -39,8 +39,9 @@
 |  | Admin | FR-035 | Commission configuration | Low | Admin can set and adjust commission rates by category/provider |
 |  | Admin | FR-036 | Alerts for anomalies | Medium | System notifies admin of unusual activity (high cancellations, fraud risk) |
 
-
+<br>
 ---
+<br>
 
 ## Non-Functional Requirements
 
@@ -86,4 +87,3 @@
 |  | NFR-038 | Push notification services | FCM/APNS integration for mobile notifications | Medium |
 |  | NFR-039 | File storage integration | AWS S3 for images and documents | Medium |
 
----

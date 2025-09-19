@@ -13,11 +13,11 @@ The main goal is to facilitate the discovery, booking, and management of experie
 <br>
 
 This project will of a few sprints:
-* Analysis - [Analysis](https://github.com/Dev2C1Vieira/rural-experiences/wiki/Analysis)
+* Analysis - [Analysis](https://github.com/Dev2C1Vieira/rural-experiences/wiki/S0P1%E2%80%90Analysis)
 
-* Requirements - [Requirements ](https://github.com/Dev2C1Vieira/rural-experiences/wiki/Requirements)
+* Requirements - [Requirements ](https://github.com/Dev2C1Vieira/rural-experiences/wiki/S0P2%E2%80%90Requirements)
 
-* ER Diagram - [ER Diagram](https://github.com/Dev2C1Vieira/rural-experiences/wiki/ER-Diagram)
+* ER Diagram - [ER Diagram](https://github.com/Dev2C1Vieira/rural-experiences/wiki/S0P3%E2%80%90ERDiagram)
 
 # Notes:
 

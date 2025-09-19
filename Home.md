@@ -1,4 +1,4 @@
-Welcome to the Habitação wiki!
+Welcome to the Rural Experiences wiki!
 
 # [Rural Experiences](https://github.com/Dev2C1Vieira/rural-experiences/wiki) 
 

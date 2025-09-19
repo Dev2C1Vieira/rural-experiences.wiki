@@ -1,29 +1,22 @@
-# 1 — 📌 Resumo Executivo
+# 1 — Executive Summary
 
-**Produto:**  
-Marketplace **móvel (iOS/Android)** + **API (Laravel)** + **Back-office web** para gestão.
+**Product:** Mobile marketplace (**iOS/Android**) + **API (Laravel)** + **Web back-office** for management.  
 
----
+**Main complexities:**
+- **Availability management** / booking **concurrency**
+- **Payment flows**, **commissions**, and **refunds**
+- **Provider verification** and **content moderation**
+- **GDPR compliance / data privacy**
+- **Discoverability** (search + maps)
 
-## 🔑 Principais complexidades
-- Gestão de **disponibilidade/concorrência** de *bookings*  
-- Fluxo de **pagamentos / comissões / reembolsos**  
-- **Verificação** e **moderação** de prestadores  
-- **GDPR / privacidade**  
-- **Discoverability** → *search* + mapas  
+**Quick recommendations:**
+- **React Native (Expo)** for the MVP mobile app  
+- **Laravel API** with **Sanctum** for token-based authentication  
+- **Stripe Connect + PaymentIntents** for payments and compliance (**SCA**)  
+- **AWS S3** for file storage  
+- **FCM / Expo-notifications** for push notifications  
 
----
-
-## ⚡ Recomendações rápidas
-- **React Native (Expo)** para MVP mobile  
-- **Laravel API** com **Sanctum** para autenticação via token  
-- **Stripe Connect + PaymentIntents** para pagamentos e conformidade (**SCA**)  
-- **AWS S3** para ficheiros  
-- **FCM / Expo-notifications** para push  
-
----
-
-## 🔗 Referências
+🔗 **References:**  
 - [Stripe Docs](https://docs.stripe.com)  
 - [Expo Docs](https://docs.expo.dev)  
 - [Laravel](https://laravel.com)  

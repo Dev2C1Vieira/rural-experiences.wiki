@@ -40,8 +40,8 @@
 |  | Admin | FR-036 | Alerts for anomalies | Medium | System notifies admin of unusual activity (high cancellations, fraud risk) |
 
 <br>
+
 ---
-<br>
 
 ## Non-Functional Requirements
 

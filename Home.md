@@ -1,6 +1,6 @@
 Welcome to the Habitação wiki!
 
-# [University Residence](https://github.com/Dev2C1Vieira/repo_M02/wiki) 
+# [Rural Experiences](https://github.com/Dev2C1Vieira/rural-experiences/wiki) 
 
 The Rural Experiences Platform is a digital marketplace that connects travelers and rural life enthusiasts with local providers of authentic experiences in rural settings.
 The project includes a mobile application (iOS/Android), a central Laravel backend, and a web back-office for administration.

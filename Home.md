@@ -12,7 +12,7 @@ The main goal is to facilitate the discovery, booking, and management of experie
 
 <br>
 
-This project will consist of 7 sprints:
+This project will of a few sprints:
 * Analysis - [Analysis](https://github.com/Dev2C1Vieira/rural-experiences/wiki/Analysis)
 
 * Requirements - [Requirements ](https://github.com/Dev2C1Vieira/rural-experiences/wiki/Requirements)

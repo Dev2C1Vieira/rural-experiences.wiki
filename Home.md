@@ -17,7 +17,7 @@ This project will of a few sprints:
 
 * Requirements - [Requirements ](https://github.com/Dev2C1Vieira/rural-experiences/wiki/Requirements)
 
-* ER Diagram - [ER Diagram](https://github.com/Dev2C1Vieira/rural-experiences/wiki/Requirements)
+* ER Diagram - [ER Diagram](https://github.com/Dev2C1Vieira/rural-experiences/wiki/ER-Diagram)
 
 # Notes:
 

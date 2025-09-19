@@ -1,1 +1,1 @@
-aaaa
+![Entity-Relation Diagram](https://github.com/Dev2C1Vieira/rural-experiences/blob/main/wiki-images/ER-1.png)
